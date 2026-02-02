@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praful & Akanksha Forever</title>
+    <style>
+        body {
+            background-color: #ffeef2;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #d63384;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        h1 { font-size: 2.5em; margin-bottom: 10px; }
+        .date { font-weight: bold; color: #ff4d6d; font-size: 1.2em; }
+        .story-section { margin-top: 30px; line-height: 1.6; }
+        .dudu-bubu-placeholder {
+            font-size: 50px;
+            margin: 20px 0;
+        }
+        .heart { color: #ff4d6d; animation: beat 1s infinite alternate; font-size: 30px; }
+        @keyframes beat { from { transform: scale(1); } to { transform: scale(1.2); } }
+        footer { margin-top: 40px; font-size: 0.8em; color: #888; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="heart">❤️</div>
+    <h1>Praful & Akanksha</h1>
+    <p class="date">Since February 21, 2025</p>
+
+    <div class="dudu-bubu-placeholder">🐼❤️🐱</div>
+
+    <div class="story-section">
+        <h3>How it Started...</h3>
+        <p>On 21.02.2025, our world changed. Like Dudu and Bubu finding their favorite snack, we found each other. It wasn't just a date; it was the start of "us."</p>
+        
+        <hr style="border: 0.5px solid #ffccd5; width: 50%;">
+        
+        <h3>How it's Going!</h3>
+        <p>Every day with you, Praful, is a new adventure. Whether we are being silly, supportive, or just lazy like Bubu, I'm so glad I have you by my side, Akanksha.</p>
+    </div>
+
+    <div class="heart">💖</div>
+    <p><i>"I love you more than Dudu loves peaches!"</i></p>
+</div>
+
+<footer>Created with love for our anniversary</footer>
+
+</body>
+</html>
